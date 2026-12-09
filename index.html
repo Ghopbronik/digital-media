@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual AI Navigator</title>
+  <link rel="icon" href="images/poster.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- Шапка сайта -->
+  <header>
+    <strong>Visual AI Navigator</strong>
+    <nav>
+      <a href="#brief">Новая подборка</a>
+      <a href="#catalog">Каталог</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Вступление -->
+    <section class="intro">
+      <p class="eyebrow">ВДОХНОВЕНИЕ ДЛЯ ВАШЕГО ПРОЕКТА</p>
+      <h1>Идеи для вашего дизайна</h1>
+      <p>Соберите визуальное настроение из шести референсов.</p>
+      <a class="button" href="#brief">Начать подборку</a>
+    </section>
+
+    <!-- Форма подбирает референсы по описанию и формату. -->
+    <section class="panel" id="brief">
+      <h2>Опишите задачу</h2>
+      <form id="brief-form">
+        <div class="form-fields">
+          <div>
+            <label for="task">Что вы хотите создать?</label>
+            <input id="task" name="task" type="text" minlength="10" maxlength="200" required placeholder="Например: афиша выставки современного искусства">
+            <p class="hint">От 10 до 200 символов. Обязательное поле.</p>
+          </div>
+          <div>
+            <label for="format">Формат проекта</label>
+            <select id="format" name="format">
+              <option value="poster">Постер</option>
+              <option value="website">Сайт</option>
+              <option value="illustration">Иллюстрация</option>
+            </select>
+          </div>
+        </div>
+        <button class="button" id="submit-task" type="submit" disabled>Подобрать референсы</button>
+      </form>
+      <p class="hint">Подбор из шести готовых референсов по формату и ключевым словам. Например: «тёплая палитра», «горы», «портрет».</p>
+    </section>
+
+    <!-- Поиск и фильтр управляются JavaScript -->
+    <section id="catalog">
+      <p class="eyebrow">ВАША ВИЗУАЛЬНАЯ КОЛЛЕКЦИЯ</p>
+      <h2>Каталог референсов</h2>
+      <div class="form-fields">
+        <div>
+          <label for="search">Поиск по названию</label>
+          <input id="search" type="search" placeholder="Например: постер" disabled>
+        </div>
+        <div>
+          <label for="category">Цветовая категория</label>
+          <select id="category" disabled>
+            <option value="all">Все</option>
+            <option value="warm">Тёплые</option>
+            <option value="cold">Холодные</option>
+          </select>
+        </div>
+      </div>
+      <p id="selection-info" class="hint" role="status" hidden></p>
+      <div class="catalog-actions">
+        <label><input id="only-favorites" type="checkbox" disabled> Только избранное</label>
+        <button id="reset" class="secondary" type="button" disabled>Сбросить подборку</button>
+      </div>
+      <p id="status" role="status">Загрузка карточек...</p>
+      <p id="saved-count" class="hint" role="status">В избранном: 0</p>
+      <p id="empty" hidden>Ничего не найдено. Измените фильтры, отключите «Только избранное» или сбросьте подборку.</p>
+      <button class="button" id="retry" type="button" hidden>Повторить загрузку</button>
+      <div class="cards" id="cards">
+        <!-- Карточки создаёт JavaScript из data/data.json. -->
+      </div>
+      <noscript>Для поиска, фильтров и избранного включите JavaScript в браузере.</noscript>
+      <p class="hint">Нажмите на сердечко, чтобы добавить карточку в избранное. Повторное нажатие убирает отметку. Выбор сохраняется при фильтрации, до обновления страницы.</p>
+      <button class="button" type="button" disabled>Скачивание пока недоступно</button>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer>
+    <p>Калашников Илья Николаевич · 2-МД-13 · Digital Media</p>
+  </footer>
+</body>
+</html>
