@@ -4,10 +4,7 @@
     "title": "Постер",
     "category": "cold",
     "description": "Холодная палитра и крупный заголовок.",
-    "tags": [
-      "cold"
-    ],
-    "image": "images/poster.png",
+    "image": "assets/images/poster.png",
     "explanation": "Крупный текст привлекает внимание, а силуэты гор создают глубину.",
     "formats": "poster",
     "keywords": "постер афиш гор пейзаж"
@@ -17,10 +14,7 @@
     "title": "Типографика",
     "category": "warm",
     "description": "Светлый фон и крупные буквы.",
-    "tags": [
-      "warm"
-    ],
-    "image": "images/type.png",
+    "image": "assets/images/type.png",
     "explanation": "Разный размер текста помогает отделить главное от деталей.",
     "formats": "poster website",
     "keywords": "типограф шрифт букв текст минимал"
@@ -30,10 +24,7 @@
     "title": "Мудборд",
     "category": "warm",
     "description": "Бежевые оттенки и природные фактуры.",
-    "tags": [
-      "warm"
-    ],
-    "image": "images/moodboard.png",
+    "image": "assets/images/moodboard.png",
     "explanation": "Общая палитра объединяет разные материалы в одно настроение.",
     "formats": "poster website illustration",
     "keywords": "мудборд природ беж фактур"
@@ -43,10 +34,7 @@
     "title": "Интерфейс",
     "category": "cold",
     "description": "Синие оттенки и простые блоки.",
-    "tags": [
-      "cold"
-    ],
-    "image": "images/interface.png",
+    "image": "assets/images/interface.png",
     "explanation": "Повторяющиеся блоки делают страницу понятной и аккуратной.",
     "formats": "website",
     "keywords": "интерфейс сайт прилож кнопк"
@@ -56,10 +44,7 @@
     "title": "Портрет",
     "category": "warm",
     "description": "Мягкий свет и золотистые оттенки.",
-    "tags": [
-      "warm"
-    ],
-    "image": "images/portrait.png",
+    "image": "assets/images/portrait.png",
     "explanation": "Свет выделяет лицо на тёмном фоне и создаёт спокойное настроение.",
     "formats": "illustration",
     "keywords": "портрет лиц человек"
@@ -69,10 +54,7 @@
     "title": "Иллюстрация",
     "category": "cold",
     "description": "Горы и небо в холодных тонах.",
-    "tags": [
-      "cold"
-    ],
-    "image": "images/illustration.png",
+    "image": "assets/images/illustration.png",
     "explanation": "Крупные формы делают композицию простой и выразительной.",
     "formats": "illustration",
     "keywords": "иллюстрац гор пейзаж"
